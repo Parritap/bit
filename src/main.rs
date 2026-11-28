@@ -96,6 +96,6 @@ fn _main() -> Result<(), io::Error> {
 
         BitCommands::CatFile { hash, print } => objects::cat_object(hash, *print),
 
-        BitCommands::Status {} => index::populate_index(),
+        BitCommands::Status => index::populate_index(),
     }
 }

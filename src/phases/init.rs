@@ -9,7 +9,7 @@ const PREFIX: &str = "./.bit/";
 const INIT_DIRS: [&str; 4] = ["objects", "refs/heads/master", "hooks", "info"];
 const INIT_FILES: [&str; 2] = ["index", "HEAD"];
 
-/// check if repo exists, else, inits a bit repo.
+/// check if repo exists
 /// Auxiliary function ran to make sure we do not overwrite the old contents.
 pub fn check_dir() -> Result<(), Error> {
     if path::find_bit_dir().is_some() {
